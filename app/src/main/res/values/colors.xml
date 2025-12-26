@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#FF0000</color>
+    <color name="main_activity_color">#CCE5FF</color>
+    <color name="main_activity_elements_color">#0066CC</color>
+    <color name="panel_background_color">#FFE4B5</color>
+    <color name="category_color">#FFA07A</color>
+    <color name="search_button_background">#FF6347</color>
+</resources>

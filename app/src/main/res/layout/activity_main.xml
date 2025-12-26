@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_activity_color"
+    tools:context=".MainActivity">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/loh"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/panel_background_color"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="300dp"
+            android:layout_height="100dp"
+            android:gravity="center"
+            android:text="НАЧАТЬ НАХУЙ"
+            android:textSize="34dp"
+            android:textStyle="bold" />
+
+
+    </com.google.android.material.card.MaterialCardView>
+
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/redbull"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="60dp"
+        app:layout_constraintStart_toStartOf="@id/loh"
+        app:layout_constraintTop_toBottomOf="@id/loh"
+
+        >
+
+        <TextView
+            android:id="@+id/balik"
+            android:layout_width="200dp"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:text="40000"
+            android:textSize="34dp" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <View
+        android:id="@+id/view"
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        app:layout_constraintTop_toTopOf="@id/loh"
+
+        />
+
+    <ImageButton
+        android:layout_width="100dp"
+        android:layout_height="190dp"
+        android:scaleX="1"
+        android:scaleY="1"
+        android:src="@drawable/redbull"
+        android:background="@drawable/empty"
+        app:layout_constraintStart_toEndOf="@id/redbull"
+        app:layout_constraintTop_toBottomOf="@+id/view" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/FRIBEEET"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="160dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginBottom="160dp"
+        android:visibility="invisible"
+        app:cardBackgroundColor="#E41111"
+        app:cardCornerRadius="30dp"
+        tools:layout_editor_absoluteX="30dp"
+        tools:layout_editor_absoluteY="150dp">
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="ФРИБЕТ!!!!"
+            android:textColor="@color/black"
+            android:textSize="40dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/desc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="80dp"
+            android:layout_marginEnd="20dp"
+            android:text="ТОЛЬКО СЕГОДНЯ ЗАБИРАЙТЕ БЕСПЛАТНЫЕ 40К БАНОК РЕДБУЛА ДЛЯ ПЕРВОЙ СТАВКИ !!!!!"
+            android:textColor="@color/black"
+            android:textSize="30dp" />
+
+        <ImageButton
+            android:layout_width="100dp"
+            android:layout_height="190dp"
+            android:layout_marginTop="250dp"
+            android:scaleX="1"
+            android:scaleY="1"
+            android:background="@drawable/empty"
+            android:src="@drawable/redbull" />
+
+        <ImageButton
+            android:layout_width="100dp"
+            android:layout_height="190dp"
+            android:layout_marginStart="70dp"
+            android:layout_marginTop="250dp"
+            android:scaleX="1"
+            android:scaleY="1"
+            android:background="@drawable/empty"
+            android:src="@drawable/redbull" />
+
+        <ImageButton
+            android:layout_width="100dp"
+            android:layout_height="190dp"
+            android:layout_marginStart="140dp"
+            android:layout_marginTop="250dp"
+            android:scaleX="1"
+            android:scaleY="1"
+            android:background="@drawable/empty"
+            android:src="@drawable/redbull" />
+
+        <ImageButton
+            android:layout_width="100dp"
+            android:layout_height="190dp"
+            android:layout_marginStart="210dp"
+            android:layout_marginTop="250dp"
+             android:scaleX="1"
+            android:scaleY="1"
+            android:background="@drawable/empty"
+            android:src="@drawable/redbull" />
+
+        <ImageButton
+            android:layout_width="100dp"
+            android:layout_height="190dp"
+            android:layout_marginStart="280dp"
+            android:layout_marginTop="250dp"
+            android:scaleX="1"
+            android:scaleY="1"
+            android:background="@drawable/empty"
+            android:src="@drawable/redbull" />
+
+        <ImageButton
+            android:id="@+id/back"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:layout_margin="10dp"
+            android:background="@drawable/empty"
+            android:src="@android:drawable/btn_dialog" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/net_babla"
+        android:layout_width="300dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="100dp"
+        app:cardBackgroundColor="#E41111"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:visibility="invisible"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="ЛОХ.                            ВСЕ ПРОЕБАЛ"
+            android:textSize="40dp"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            />
+
+        <ImageButton
+            android:id="@+id/back_loh"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:layout_margin="10dp"
+            android:background="@drawable/empty"
+            android:src="@android:drawable/btn_dialog" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
